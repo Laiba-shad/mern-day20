@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Coca-Cola 500ml",
+    "price": 120,
+    "img": "https://placehold.co/300x200/red/white?text=Coca+Cola"
+  },
+  {
+    "id": 2,
+    "name": "Fresh Lemonade",
+    "price": 150,
+    "img": "https://placehold.co/300x200/yellow/black?text=Lemonade"
+  },
+  {
+    "id": 3,
+    "name": "Iced Coffee",
+    "price": 200,
+    "img": "https://placehold.co/300x200/brown/white?text=Iced+Coffee"
+  },
+  {
+    "id": 4,
+    "name": "Mango Smoothie",
+    "price": 250,
+    "img": "https://placehold.co/300x200/orange/white?text=Mango+Smoothie"
+  }
+]

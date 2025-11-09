@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "title": "Teal Blended Formal Kameez",
+    "price": 42900,
+    "img": "https://i.etsystatic.com/30332879/r/il/775c6e/3798571583/il_1080xN.3798571583_pbps.jpg",
+    "size": [2, 4, 6, 8, 10]
+  },
+  {
+    "id": 2,
+    "title": "Black Cotton Kurta",
+    "price": 31900,
+    "img": "https://i.etsystatic.com/30332879/r/il/775c6e/3798571583/il_1080xN.3798571583_pbps.jpg",
+    "size": [2, 4, 6, 8, 10]
+  },
+  {
+    "id": 3,
+    "title": "Black Cotton Kurta",
+    "price": 31900,
+    "img": "https://i.etsystatic.com/30332879/r/il/775c6e/3798571583/il_1080xN.3798571583_pbps.jpg",
+    "size": [2, 4, 6, 8, 10]
+  },
+  {
+    "id": 4,
+    "title": "Black Cotton Kurta",
+    "price": 31900,
+    "img": "https://i.etsystatic.com/30332879/r/il/775c6e/3798571583/il_1080xN.3798571583_pbps.jpg",
+    "size": [2, 4, 6, 8, 10]
+  }
+
+]
